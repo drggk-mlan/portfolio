@@ -1,0 +1,26 @@
+.about-bio {
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 640px;
+  margin-bottom: 28px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.skill-tag:hover {
+  background: var(--border-hover);
+}
